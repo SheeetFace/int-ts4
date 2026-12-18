@@ -1,0 +1,47 @@
+.panel {
+    position: fixed;
+    width: 250px;
+    max-width: 250px;
+    border: 1px solid var(--mantine-color-dark-4);
+    border-radius: 8px;
+    padding: 12px;
+    top: 0;
+    bottom: 0;
+    right: 16px;
+    margin-block: auto;
+    height: fit-content;
+}
+
+.status {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.revealed {
+    color: var(--mantine-color-green-4);
+}
+
+.locked {
+    color: var(--mantine-color-violet-4);
+}
+
+.row {
+    display: flex;
+    gap: 6px;
+}
+
+.field {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    font-size: 11px;
+    color: var(--mantine-color-dimmed);
+}
+
+.value {
+    font-size: 11px;
+    word-break: break-all;
+}

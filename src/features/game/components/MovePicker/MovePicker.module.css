@@ -1,0 +1,15 @@
+.beatenSlot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.beatenIcon {
+  color: var(--mantine-color-green-6);
+  opacity: 0;
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.beatenIcon[data-beaten='true'] {
+  opacity: 1;
+}

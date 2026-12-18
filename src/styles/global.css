@@ -1,0 +1,41 @@
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      60rem 40rem at 15% -10%,
+      color-mix(in srgb, var(--mantine-color-violet-9) 40%, transparent),
+      transparent 65%
+    ),
+    radial-gradient(
+      50rem 36rem at 110% 115%,
+      color-mix(in srgb, var(--mantine-color-cyan-9) 32%, transparent),
+      transparent 65%
+    ),
+    var(--mantine-color-dark-9);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: var(--mantine-color-violet-7);
+  color: var(--mantine-color-white);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--mantine-color-dark-4) transparent;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--mantine-color-dark-4);
+  border-radius: 8px;
+  border: 2px solid var(--mantine-color-dark-9);
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--mantine-color-violet-7);
+}

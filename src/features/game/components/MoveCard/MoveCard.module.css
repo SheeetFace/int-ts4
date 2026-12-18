@@ -1,0 +1,42 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 160px;
+  padding: 26px 16px 20px;
+  border-radius: 16px;
+  border: 1px solid var(--mantine-color-dark-4);
+  background: linear-gradient(160deg, var(--mantine-color-dark-6), var(--mantine-color-dark-8));
+    /* background: linear-gradient(160deg, var(--mantine-color-violet-9), var(--mantine-color-cyan-9)); */
+  color: var(--mantine-color-text);
+  animation: popIn 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+  transition: 0.16s ease;
+}
+
+.interactive {
+  cursor: pointer;
+  &:hover {
+    transform: translateY(-6px) scale(1.1);
+    box-shadow: 0 12px 32px -12px var(--mantine-color-violet-7), 0 0 0 1px var(--mantine-color-violet-8);
+  }
+}
+
+.selected {
+  border-color: var(--mantine-color-cyan-5);
+  box-shadow: 0 0 0 1px var(--mantine-color-cyan-6), 0 12px 36px -12px var(--mantine-color-cyan-7);
+}
+
+.reveal { animation: flipIn 0.5s cubic-bezier(0.2, 0.8, 0.3, 1) both; }
+
+.emoji {
+  font-size: 56px;
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.9); }
+}
+
+@keyframes flipIn {
+  from { opacity: 0; transform: perspective(600px) rotateY(80deg) scale(0.9); }
+}
